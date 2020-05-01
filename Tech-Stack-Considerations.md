@@ -1,1 +1,5 @@
-The tech stack findings and decisions
+What and Why ?
+
+Front end ?
+Database ?
+Api ?
